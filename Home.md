@@ -35,6 +35,6 @@ libeay32.lib
 - add libraries *ssleay32.lib;libeay32.lib*
 
 ## using curl lib
-- add preprocessor *CURL_STATICLIB`
+- add preprocessor *CURL_STATICLIB*
 - add include directory *curl*
 - add libraries *libcurl.lib;crypt32.lib*

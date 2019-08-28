@@ -29,3 +29,12 @@ libeay32.lib
 - unzip and enter curl folder
 - mkdir build && cd build
 - cmake -G "Visual Studio 15 2017 Win64" ..
+- open sln, in *libcurl* project properties
+- add preprocessor *USE_OPENSSL;_CRYPT32_*
+- add include directory *openssl*
+- add libraries *ssleay32.lib;libeay32.lib*
+
+## using curl lib
+- add preprocessor *CURL_STATICLIB`
+- add include directory *curl*
+- add libraries *libcurl.lib;crypt32.lib*
